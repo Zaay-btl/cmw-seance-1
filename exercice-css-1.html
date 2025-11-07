@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS exo 1</title>
+    <style>
+        h1 {
+            color: #0000ff;
+        }
+        h2 {
+            color: #179357;
+        }
+        p {
+            color: #de5e0f;
+        }
+        div {
+            color: rgb(129, 9, 47);
+        }
+        #p2 {
+            color: pink;
+        }
+        .paragraph {
+            background: violet;
+            color: white;
+        }
+        div .paragraph:nth-child(2) {
+            background : yellow;
+            color: black;
+        }
+        div .paragraph:nth-child(1) {
+            display: none; 
+            /*opacity: 0;*/
+        }
+    </style>
+</head>
+<body>
+    <h1>Bonjour</h1>
+    <p>Hello</p>
+    <div>Salam</div>
+    <h2>Holà</h2>
+    <div>
+        <p class="paragraph"> Salut à tous</p>
+        <p class="paragraph"> Salut à tous</p>
+        <p class="paragraph"> Salut à tous</p>
+    </div>
+</body>
+</html>
